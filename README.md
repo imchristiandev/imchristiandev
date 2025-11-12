@@ -52,7 +52,7 @@ I’m passionate about crafting **clean, maintainable interfaces** with **React 
 ### 📫 Let’s Connect!
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Christian_Ramírez-blue?logo=linkedin)](https://linkedin.com/in/christianfrontend)  
-[![Email](https://img.shields.io/badge/Email-christianramirez1188%40gmail.com-red?logo=gmail)](mailto:christianramirez1188@gmail.com)  
+[![Email](https://img.shields.io/badge/Email-cdramirez88%40outlook.com-red?logo=outlook)](mailto:cdramirez88@outlook.com)  
 
 ---
 
