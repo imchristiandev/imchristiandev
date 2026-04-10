@@ -1,6 +1,6 @@
 # 👋 Hey, I'm Christian Ramírez
 
-💻 **Front-end Developer** with +7 years of experience building and scaling **e-commerce and web applications** for brands like **Mercado Libre, Samsung, Whirlpool, and KitchenAid**.  
+💻 **Front-end Developer** with +10 years of experience building and scaling **e-commerce and web applications** for brands like **Mercado Libre, Samsung, Whirlpool, and KitchenAid**.  
 I’m passionate about crafting **clean, maintainable interfaces** with **React + TypeScript**, always blending logic, design, and performance.
 
 ---
